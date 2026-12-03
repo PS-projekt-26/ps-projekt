@@ -36,3 +36,8 @@ go.work.sum
 
 # macOS
 .DS_Store
+
+#llama
+llama-go/
+modeli/
+*.gguf
